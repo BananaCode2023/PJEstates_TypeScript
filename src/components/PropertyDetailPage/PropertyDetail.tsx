@@ -23,7 +23,7 @@ function PropertyDetail ({propertiesData}:{propertiesData: Property[]}) {
     return (
         <>
             <PropertyGallery propertyDetail={propertyDetail}/>
-            <PropertyOverview/>
+            <PropertyOverview propertyDetail={propertyDetail}/>
             <PropertyContact/>
             <PropertyInformation/>
             <FeaturedProperties propertiesData={propertiesData}/>
