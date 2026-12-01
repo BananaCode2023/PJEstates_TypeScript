@@ -1,9 +1,59 @@
+import type { Property } from '../../../modules/propertyType'
+import { DarkBtn } from '../../Buttons/DarkBtn'
 import styles from './PropertyContact.module.css'
+import { RiArrowRightLine } from "react-icons/ri";
+import { MdLocalPhone } from "react-icons/md";
+import { LuMail } from "react-icons/lu";
+import { SiZillow } from "react-icons/si";
 
-function PropertyContact () {
+function PropertyContact ({propertyDetail}:{propertyDetail:Property}) {
     return (
         <section id={styles.propertyContact}>
-            PropertyContact
+            <div className={styles.contactContainer}>
+                <div className={`${styles.contactCol} ${styles.contactAgent}`}>
+                    <small className={`pre-title ${styles.preTitle}`}>Listing agent{propertyDetail.agents.length > 1 ? 's' : ''}</small>
+                    
+                    {propertyDetail.agents.map((agent, index) => {
+                        return (
+                        <div className={styles.agentCard} key={index}>
+                            <div className={styles.cardHeader}>
+                                <div className={styles.agentImg}>
+                                    <img src="/PJEstatesLogo.png" alt="agent-image" />
+                                </div>
+                                <div className={styles.agentInfo}>
+                                    <h3>{agent}</h3>
+                                    <p>Real Estate Agent</p>
+                                    <span>CA DRE# {propertyDetail.agentLicenses[index]}</span>
+                                </div>
+                            </div>
+                            <div className={styles.cardFooter}>
+                                <DarkBtn 
+                                    path={``} 
+                                    linkText={'Contact Agent'} 
+                                    rightIcon={<RiArrowRightLine />}
+                                />
+                                <div className={styles.agenSocials}>
+                                    <a href=''>
+                                        <MdLocalPhone/>
+                                    </a>
+                                    <a href=''>
+                                        <LuMail />
+                                    </a>
+                                    <a href=''>
+                                        <SiZillow />
+                                    </a>
+                                </div>
+                            </div>
+
+                        </div> 
+                        )
+                    })}
+                        
+                </div>
+                <div className={styles.contactCol}>
+
+                </div>
+            </div>
         </section>
     )
 }
