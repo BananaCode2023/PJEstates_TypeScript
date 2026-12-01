@@ -1,5 +1,9 @@
 #propertyOverview{
     padding-block: 96px;
+    
+    @media(max-width: 768px){
+        padding-block: 64px;
+    }
 }
 
 .overviewContainer{

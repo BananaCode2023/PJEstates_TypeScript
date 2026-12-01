@@ -1,0 +1,78 @@
+#propertyHighlights{
+    background-color: var(--color-section);
+    padding-block: 96px;
+    
+    @media(max-width: 768px){
+        padding-block: 64px;
+    }
+}
+
+.highlightsContainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    width: 100%;
+    max-width: 1320px;
+    margin-inline: auto;
+}
+
+.highlightGrid{
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--color-surface-muted);
+    margin-top: 24px;
+    
+    @media(max-width: 768px){
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+.gridCol{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 24px;
+    border-right: 1px solid var(--color-border-medium);
+    border-block: 1px solid var(--color-border-medium);
+    width: 100%;
+    padding: 44px 32px;
+
+    @media(max-width: 768px){
+        max-width: calc(50% - 66px);
+        border: 1px solid var(--color-border-medium);
+    }
+
+    @media(max-width: 525px){
+        max-width: 100%;
+        border: 1px solid var(--color-border-medium);
+    }
+
+    &:first-child{
+        border-left: 1px solid var(--color-border-medium);
+    }
+
+    svg{
+        width: auto;
+        height: 24px;
+        color: var(--color-accent);
+    }
+    
+    .gridText{
+        display: flex;
+        flex-direction: column;
+
+        strong{
+            font-size: 30px;
+            font-family: "Instrument Serif", serif;
+            font-weight: 400;
+            color: var(--color-primary);
+        }
+        span{
+            font-size: 9px;
+            letter-spacing: 0.54px;
+            font-weight: 400;
+            color: var(--color-text-muted);
+        }
+    }
+}

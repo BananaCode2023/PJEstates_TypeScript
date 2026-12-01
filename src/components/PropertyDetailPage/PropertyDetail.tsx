@@ -7,6 +7,7 @@ import PropertyContact from "./PropertyContact/PropertyContact"
 import PropertyGallery from "./PropertyGallery/PropertyGallery"
 import PropertyInformation from "./PropertyInformation/PropertyInformation"
 import PropertyOverview from "./PropertyOverview/PropertyOverview"
+import PropertyHighlights from "./PropertyHighlights/PropertyHighlights"
 
 function PropertyDetail ({propertiesData}:{propertiesData: Property[]}) {
 
@@ -24,6 +25,7 @@ function PropertyDetail ({propertiesData}:{propertiesData: Property[]}) {
         <>
             <PropertyGallery propertyDetail={propertyDetail}/>
             <PropertyOverview propertyDetail={propertyDetail}/>
+            <PropertyHighlights propertyDetail={propertyDetail}/>
             <PropertyContact/>
             <PropertyInformation/>
             <FeaturedProperties propertiesData={propertiesData}/>
