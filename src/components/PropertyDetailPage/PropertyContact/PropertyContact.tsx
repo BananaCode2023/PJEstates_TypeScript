@@ -21,7 +21,7 @@ function PropertyContact ({propertyDetail}:{propertyDetail:Property}) {
                                     <img src="/PJEstatesLogo.png" alt="agent-image" />
                                 </div>
                                 <div className={styles.agentInfo}>
-                                    <h3>{agent}</h3>
+                                    <h2>{agent}</h2>
                                     <p>Real Estate Agent</p>
                                     <span>CA DRE# {propertyDetail.agentLicenses[index]}</span>
                                 </div>
@@ -32,7 +32,7 @@ function PropertyContact ({propertyDetail}:{propertyDetail:Property}) {
                                     linkText={'Contact Agent'} 
                                     rightIcon={<RiArrowRightLine />}
                                 />
-                                <div className={styles.agenSocials}>
+                                <div className={styles.agentSocials}>
                                     <a href=''>
                                         <MdLocalPhone/>
                                     </a>
@@ -50,8 +50,18 @@ function PropertyContact ({propertyDetail}:{propertyDetail:Property}) {
                     })}
                         
                 </div>
-                <div className={styles.contactCol}>
-
+                <div className={`${styles.contactCol} ${styles.contactForm}`}>
+                    <small className={`pre-title ${styles.preTitle}`}>Request more info</small>
+                    <h2>Interested in this property?</h2>
+                    <form>
+                        <input className={styles.name} type="text" placeholder='Your name' />
+                        <input className={styles.email} type="text" placeholder='Email address' />
+                        <input className={styles.phone} type="text" placeholder='Phone number' />
+                        <textarea className={styles.message} placeholder={`I'm interested in ${propertyDetail.addressName}`} />
+                        <button className={styles.submitBtn}>
+                            Send request <RiArrowRightLine />
+                        </button>
+                    </form>
                 </div>
             </div>
         </section>

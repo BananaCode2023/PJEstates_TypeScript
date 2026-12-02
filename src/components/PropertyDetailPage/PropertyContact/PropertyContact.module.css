@@ -1,0 +1,189 @@
+#propertyContact{
+    padding-top: 96px;
+    padding-bottom: 24px;
+    
+    @media(max-width: 768px){
+        padding-top: 64px;
+    }
+}
+
+.contactContainer{
+    display: flex;
+    align-items: stretch;
+    gap: 24px;
+    width: 100%;
+    max-width: 1320px;
+    margin-inline: auto;
+
+    .preTitle{
+        display: block;
+        margin-bottom: 24px;
+    }
+
+    @media(max-width: 990px){
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+.contactCol{
+    padding: 40px;
+    border: 1px solid var(--color-border-medium);
+    width: 50%;
+    @media(max-width: 990px){
+        width: calc(100% - 88px);
+    }
+}
+
+.agentCard{
+
+    &:nth-child(3){
+        padding-top: 44px;
+    }
+
+    .cardHeader{
+        display: flex;
+        align-items: center;
+        gap: 24px;
+        padding-bottom: 16px;
+        margin-bottom: 16px;
+        border-bottom: 1px solid var(--color-border-medium);
+
+        
+
+        h2{
+            font-size: 32px;
+            margin: 0;
+        }
+
+        p{
+            font-size: 11px;
+            margin-top: 16px;
+            margin-bottom: 0;
+            line-height: 12px;
+        }
+
+        span{
+            font-size: 8px;
+            color: var(--color-text-subtle);
+            margin-top: 0;
+        }
+
+        img{
+            width: 116px;
+            height: auto;
+        }
+    }
+    
+    .cardFooter{
+        display: flex;
+        align-items: center;
+
+        @media(max-width: 525px){
+            flex-direction: column;
+            align-items: flex-start;
+            justify-content: flex-start;
+
+            a{
+                margin-bottom: 16px;
+                width: calc(100% - 44px);
+            }
+        }
+
+        .agentSocials{
+            display: flex;
+            gap: 8px;
+            a{
+                padding: 16px;
+                border: 1px solid var(--color-border-medium);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: var(--color-primary);
+                transition: 0.3s;
+                
+                &:hover{
+                    color: white;
+                    background-color: var(--color-accent);
+                    border: 1px solid var(--color-accent);
+                }
+            }
+        }
+    }
+}
+
+.contactForm{
+    h2{
+        font-size: 32px;
+        margin: 0;
+    }
+
+    form{
+        padding-top: 32px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+
+        input{
+            font-size: 12px;
+            padding: 16px;
+            font-family: montserrat;
+            width: calc(50% - 40px);
+            border: 1px solid var(--color-border-medium);
+
+            @media(max-width: 525px){
+                width: 100%;
+            }
+        }
+
+        .phone{
+            width: 100%;
+        }
+
+        textarea{
+            font-size: 12px;
+            padding: 16px;
+            font-family: montserrat;
+            height: 100px;
+            width: 100%;
+            display: block;
+            border: 1px solid var(--color-border-medium);
+        }
+
+        button{
+            background-color: var(--color-primary);
+            color: var(--white);
+            border: 1px solid var(--color-primary);
+            text-decoration: none;
+            height: 54px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 11px;
+            padding-inline: 24px;
+            padding-block: 4px;
+            font-size: 10px;
+            line-height: 15px;
+            letter-spacing: 1.2px;
+            font-weight: 600;
+            font-family: montserrat;
+            transition: 0.2s;
+            margin-right: auto;
+            text-transform: uppercase;
+            cursor: pointer;
+
+            svg{
+                font-size: 16px;
+            }
+
+            &:hover{
+                background-color: var(--color-accent);
+                border: 1px solid var(--color-accent);
+            }
+
+            @media(max-width: 525px){
+                width: 100%;
+            }
+        }
+    }
+}
