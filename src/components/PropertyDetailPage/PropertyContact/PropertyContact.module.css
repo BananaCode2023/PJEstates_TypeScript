@@ -1,8 +1,4 @@
-#propertyContact{
-    padding-block: 0;
-}
-
-.contactContainer{
+.propertyContact{
     display: flex;
     align-items: stretch;
     gap: 24px;
@@ -110,6 +106,8 @@
 }
 
 .contactForm{
+    background-color: var(--color-empty);
+
     h2{
         font-size: 32px;
         margin: 0;
