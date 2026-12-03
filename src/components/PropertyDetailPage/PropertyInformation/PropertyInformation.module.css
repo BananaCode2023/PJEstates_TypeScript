@@ -1,0 +1,9 @@
+#propertyInformation{
+    padding-top: 96px;
+    padding-bottom: 24px;
+    background-color: var(--color-background);
+    
+    @media(max-width: 768px){
+        padding-top: 64px;
+    }
+}

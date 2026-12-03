@@ -137,7 +137,6 @@ header{
 
             &:focus-visible{
                 outline: var(--color-surface) auto 1px;
-                border-color: transparent;
             }
         }
 

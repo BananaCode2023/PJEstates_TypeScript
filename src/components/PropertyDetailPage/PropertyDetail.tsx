@@ -3,7 +3,6 @@
 import { useParams } from "react-router-dom"
 import type { Property } from "../../modules/propertyType"
 import FeaturedProperties from "../FeaturedProperties/FeaturedProperties"
-import PropertyContact from "./PropertyContact/PropertyContact"
 import PropertyGallery from "./PropertyGallery/PropertyGallery"
 import PropertyInformation from "./PropertyInformation/PropertyInformation"
 import PropertyOverview from "./PropertyOverview/PropertyOverview"
@@ -26,8 +25,8 @@ function PropertyDetail ({propertiesData}:{propertiesData: Property[]}) {
             <PropertyGallery propertyDetail={propertyDetail}/>
             <PropertyOverview propertyDetail={propertyDetail}/>
             <PropertyHighlights propertyDetail={propertyDetail}/>
-            <PropertyContact propertyDetail={propertyDetail}/>
-            <PropertyInformation/>
+            
+            <PropertyInformation propertyDetail={propertyDetail}/>
             <FeaturedProperties propertiesData={propertiesData}/>
         </>
     )
