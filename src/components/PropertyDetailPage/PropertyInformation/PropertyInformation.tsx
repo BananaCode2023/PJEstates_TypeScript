@@ -9,6 +9,8 @@ function PropertyInformation ({propertyDetail}:{propertyDetail:Property}) {
         <section id={styles.propertyInformation}>
             <PropertyContact propertyDetail={propertyDetail}/>
             <PropertyDescription propertyDetail={propertyDetail}/>
+
+            
         </section>
     )
 }
