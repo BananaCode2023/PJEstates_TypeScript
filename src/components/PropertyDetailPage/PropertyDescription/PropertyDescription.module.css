@@ -51,6 +51,9 @@
         width: calc(100% - 88px);
         position: relative;
         max-width: unset;
+        margin-bottom: 0;
+        font-size: 12px;
+        line-height: 22px;
 
         @media(max-width: 768px){
             width: 100%;

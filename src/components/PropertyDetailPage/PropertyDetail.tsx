@@ -22,6 +22,8 @@ function PropertyDetail ({propertiesData}:{propertiesData: Property[]}) {
 
     return (
         <>
+            <title>{`About ${propertyDetail.addressName}`}</title>
+
             <PropertyGallery propertyDetail={propertyDetail}/>
             <PropertyOverview propertyDetail={propertyDetail}/>
             <PropertyHighlights propertyDetail={propertyDetail}/>
