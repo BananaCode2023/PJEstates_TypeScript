@@ -1,5 +1,4 @@
 import type { Property } from '../../../modules/propertyType'
-import PropertyContact from '../PropertyContact/PropertyContact'
 import styles from './PropertyDescription.module.css'
 
 
